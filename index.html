@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="404-tick.png" type="image/x-icon">
+    <title>PopUp</title>
+</head>
+<body>
+    <div class="container">
+        <button type="submit" class="btn" onclick="showPopup()">Submit</button>
+        <div class="popup" id="pops">
+            <img src="404-tick.png">
+            <h2>Obrigado!</h2>
+            <p>Documentos aceites com sucesso. Obrigado</p>
+            <button type="button" onclick="NoShowPopup()">OK</button>
+        </div>
+    </div>
+
+    <script>
+        let popup = document.getElementById('pops');
+
+        function showPopup(){
+            popup.classList.add('show-popup');
+        }
+        function NoShowPopup(){
+            popup.classList.remove('show-popup');
+        }
+    </script>
+</body>
+</html>
